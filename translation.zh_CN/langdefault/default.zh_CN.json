@@ -109,14 +109,6 @@
   "ui_font_statusbar_size__mac" : 0,
 
   //[渲染器]
-  //防编辑闪烁的延迟时间(毫秒) [支持后缀]
-  //Value 0: 禁用此功能
-  //Value 1...999: 计时器延迟(15-40适合性能较弱的系统)
-  //Value 1000: 使用特殊防闪烁代码(某些系统效果更好)
-  "renderer_anti_flicker": 0,
-  "renderer_anti_flicker__linux": 0,
-  "renderer_anti_flicker__mac": 0,
-
   //文本渲染器调优选项 [支持后缀]
   //值为包含下列字符的字符串：
   //  if 'w' in value:使用简化的字符平均宽度计算
@@ -207,6 +199,24 @@
   //  3: 每次均显示重载确认弹窗
   //  4: 仅当编辑器有修改时显示重载确认弹窗
   "ui_notif_confirm": 0,
+
+  //Windows 下检测已打开文件与被监视文件夹变动的方式。
+  //这是程序自身的默认值，仅供以 mode=DIRWMODE_DEFAULT 调用
+  //dirwatch_proc() 的插件使用；插件可为每次监视自行选择模式
+  //（Project Manager 有自己的 "文件夹监视器" 选项，
+  //不跟随此项）。
+  //  "auto": 使用 Windows API ReadDirectoryChangesW；
+  //          被其拒绝的文件夹（如某些网络共享/NAS）自动回退到
+  //          时间戳轮询（推荐）
+  //  "native": 仅使用 ReadDirectoryChangesW，不回退到轮询
+  //  "poll": 仅定期时间戳轮询（类似旧版本，
+  //          兼容性最好）
+  //其他系统始终使用轮询。选项更改即时生效（执行 "重载配置"
+  //命令或在选项对话框应用后）：使用默认模式的监视会被迁移，
+  //无需重启。
+  //轮询回退间隔取自选项 "ui_notif_time"。
+  "ui_notif_mode": "auto",
+
 
   //[文件/检测]
   //非文本文件的打开行为：
@@ -1401,10 +1411,6 @@
   //超时后消息变为灰色
   "ui_statusbar_time": 5,
 
-  //状态栏最后单元格提示框的最大行数
-  //If 0: 0表示禁用提示
-  "ui_statusbar_hint_lines": 35,
-
   //[界面]
   //窗口标题中显示的详细信息。
   //值是一个包含若干选项字符的字符串：
@@ -1473,10 +1479,9 @@
   //此选项应在按语法分析器单独配置中使用。
   "underline_color": false,
 
-  //HTML颜色代码渲染模式：
-  //  value<10: 绘制指定像素宽度的下划线
-  //  value=10: 着色文本背景
-  //  value=11: 仅在函数括号内着色文本背景
+  //HTML 颜色代码的下划线：线宽（像素）。
+  //Value<0 为特殊值：表示宽度为 Abs(value)，且对 "nnn(...)" 形式的标记
+  //仅着色括号内的部分。
   "underline_color_size": 3,
 
   //[视图/括号匹配]
