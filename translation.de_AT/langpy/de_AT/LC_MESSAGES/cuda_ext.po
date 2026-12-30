@@ -5,230 +5,246 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: cuda_ext\n"
-"POT-Creation-Date: 2024-09-02 01:02+0200\n"
-"PO-Revision-Date: 2024-09-02 01:02+0200\n"
+"Project-Id-Version: cuda_ext v1.7.96\n"
+"POT-Creation-Date: 2026-12-23 05:18+0100\n"
+"PO-Revision-Date: 2026-12-23 05:18+0100\n"
 "Last-Translator: Markus Feichtinger <mafei at gmx.at>\n"
 "Language: de_AT\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: cd_ext.py:34 cd_ext_find_repl.py:1205 cd_ext_find_repl.py:1284
-#: cd_ext_find_repl.py:1350 cd_ext_find_repl.py:1383 cd_ext_find_repl.py:1473
-#: cd_ext_find_repl.py:1591 cd_ext_find_repl.py:1627
+#: cd_ext.py:34
+#, python-brace-format
+msgid "{} works only with normal selection"
+msgstr "{} funktioniert nur mit normaler Auswahl"
+
+#: cd_ext.py:35 cd_ext_find_repl.py:1205 cd_ext_find_repl.py:1290
+#: cd_ext_find_repl.py:1356 cd_ext_find_repl.py:1389 cd_ext_find_repl.py:1479
+#: cd_ext_find_repl.py:1598 cd_ext_find_repl.py:1636
+#, python-brace-format
 msgid "{} doesn't work with multi-carets"
 msgstr "{} funktioniert nicht mit Multi-Cursor"
 
-#: cd_ext.py:35
+#: cd_ext.py:36
+#, python-brace-format
 msgid "{} doesn't work with selection"
 msgstr "{} funktioniert nur ohne Auswahl"
 
-#: cd_ext.py:36
+#: cd_ext.py:37
+#, python-brace-format
 msgid "Cannot find matching bracket for '{}'"
 msgstr "Kann passende Klammer zu '{}' nicht finden"
 
-#: cd_ext.py:37
+#: cd_ext.py:38
+#, python-brace-format
 msgid "Cannot open: {}"
 msgstr "Kann nicht öffnen: {}"
 
-#: cd_ext.py:38 cd_ext_find_repl.py:1167 cd_ext_find_repl.py:1203
+#: cd_ext.py:39 cd_ext_find_repl.py:1167 cd_ext_find_repl.py:1203
 msgid "Need to update CudaText"
 msgstr "CudaText-Update erforderlich"
 
-#: cd_ext.py:131
+#: cd_ext.py:148
+#, python-brace-format
 msgid "Copy {}"
 msgstr "Kopieren {}"
 
-#: cd_ext.py:144
+#: cd_ext.py:161
 msgid "No clip"
 msgstr "Kein Schnipsel"
 
-#: cd_ext.py:153
+#: cd_ext.py:170
+#, python-brace-format
 msgid "Replace {} with clip"
 msgstr "{} ersetzen durch Schnipsel"
 
-#: cd_ext.py:204 cd_ext.py:313 cd_ext_find_repl.py:1757
-#: cd_ext_find_repl.py:1772
+#: cd_ext.py:221 cd_ext.py:330 cd_ext_find_repl.py:1766
+#: cd_ext_find_repl.py:1781
 msgid "Command doesn't work with multi-carets"
 msgstr "Der Befehl funktioniert nicht mit Multi-Cursor"
 
-#: cd_ext.py:209
+#: cd_ext.py:226
 msgid "Command works when no selection"
 msgstr "Der Befehl funktioniert auch ohne Auswahl"
 
-#: cd_ext.py:584 cd_ext.py:587 cd_ext.py:657 cd_ext.py:711 cd_ext.py:713
-#: cd_ext.py:751 cd_ext.py:754 cd_ext.py:917 cd_ext.py:1007 cd_ext.py:1335
-#: cd_ext.py:1363 cd_ext.py:1436 cd_ext.py:1454 cd_ext_find_repl.py:1205
-#: cd_ext_find_repl.py:1284 cd_ext_find_repl.py:1287 cd_ext_find_repl.py:1350
-#: cd_ext_find_repl.py:1354 cd_ext_find_repl.py:1383 cd_ext_find_repl.py:1473
-#: cd_ext_find_repl.py:1591 cd_ext_find_repl.py:1627
+#: cd_ext.py:601 cd_ext.py:604 cd_ext.py:674 cd_ext.py:728 cd_ext.py:730
+#: cd_ext.py:768 cd_ext.py:771 cd_ext.py:936 cd_ext.py:1029 cd_ext.py:1360
+#: cd_ext.py:1388 cd_ext.py:1461 cd_ext.py:1479 cd_ext_find_repl.py:1205
+#: cd_ext_find_repl.py:1290 cd_ext_find_repl.py:1293 cd_ext_find_repl.py:1356
+#: cd_ext_find_repl.py:1360 cd_ext_find_repl.py:1389 cd_ext_find_repl.py:1479
+#: cd_ext_find_repl.py:1598 cd_ext_find_repl.py:1636
 msgid "Command"
 msgstr "Befehl"
 
-#: cd_ext.py:638
+#: cd_ext.py:655
 msgid "Not found lines by status"
 msgstr "Keine nach Status gesuchten Zeilen"
 
-#: cd_ext.py:647
+#: cd_ext.py:664
 msgid "No line number in clipboard"
 msgstr "Keine Zeilennummer in der Zwischenablage"
 
-#: cd_ext.py:649
+#: cd_ext.py:666
+#, python-brace-format
 msgid "No line #{}"
 msgstr "Keine Zeile #{}"
 
-#: cd_ext.py:716 cd_ext.py:725 cd_ext.py:736
+#: cd_ext.py:733 cd_ext.py:742 cd_ext.py:753
 msgid "No staple to jump"
 msgstr "Keine Codefaltung zum Anspringen"
 
-#: cd_ext.py:748
+#: cd_ext.py:765
 msgid "No fold-ranges to jump to"
 msgstr "Keine Faltungsbereiche zum Anspringen"
 
-#: cd_ext.py:811
+#: cd_ext.py:829
 msgid "No bookmarks"
 msgstr "Keine Lesezeichen"
 
-#: cd_ext.py:824
+#: cd_ext.py:842
+#, python-brace-format
 msgid "Tab bookmarks: {}"
 msgstr "Lesezeichen in Dateireitern: {}"
 
-#: cd_ext.py:868
+#: cd_ext.py:887
 msgid "No numbered bookmarks in tabs"
 msgstr "Keine nummerierten Lesezeichen in Dateireitern"
 
-#: cd_ext.py:868
+#: cd_ext.py:887
 msgid "No bookmarks in tabs"
 msgstr "Keine Lesezeichen in Dateireitern"
 
-#: cd_ext.py:890
+#: cd_ext.py:909
+#, python-brace-format
 msgid "All tabs bookmarks: {}"
 msgstr "Lesezeichen aller Dateireiter: {}"
 
-#: cd_ext.py:989
+#: cd_ext.py:1011
 msgid "Align paragraphs - options (default values)"
 msgstr "Paragraphen ausrichten - Optionen (Standardwerte)"
 
-#: cd_ext.py:990
+#: cd_ext.py:1012
+#, python-brace-format
 msgid "Paragraph right margin ({})"
 msgstr "Paragraph: Rechter Rand ({})"
 
-#: cd_ext.py:991
+#: cd_ext.py:1013
 msgid "Indent of first line (0)"
 msgstr "Einzug der ersten Zeile (0)"
 
-#: cd_ext.py:992
+#: cd_ext.py:1014
 msgid "Indent of other lines (0)"
 msgstr "Einzug der anderen Zeilen (0)"
 
-#: cd_ext.py:1214
+#: cd_ext.py:1239
 msgid "Only for saved file"
 msgstr "Nur für die gespeicherte Datei"
 
-#: cd_ext.py:1218
+#: cd_ext.py:1243
 msgid "In output no errors or no current file: "
 msgstr "Keine aktuelle Datei oder keine Fehler in der Ausgabe: "
 
-#: cd_ext.py:1299
+#: cd_ext.py:1324
 msgid "No text selected"
 msgstr "Kein Text ausgewählt"
 
-#: cd_ext.py:1317
-msgid "Indented {n2-n1+1} lines"
-msgstr "{n2-n1+1} Zeilen eingerückt"
-
-#: cd_ext.py:1359
+#: cd_ext.py:1384
 msgid "Empty clip"
 msgstr "Leeres Schnipsel"
 
-#: cd_ext.py:1360
+#: cd_ext.py:1385
 msgid "No text in clip"
 msgstr "Kein Text im Schnipsel"
 
-#: cd_ext.py:1372
+#: cd_ext.py:1397
 msgid "Command works only if no selection"
 msgstr "Der Befehl funktioniert nur ohne Auswahl"
 
-#: cd_ext.py:1431
+#: cd_ext.py:1456
 msgid "Clipboard has no text"
 msgstr "Die Zwischenablage enthält keinen Text"
 
-#: cd_ext.py:1447
+#: cd_ext.py:1472
 msgid "Pasted trimmed text"
 msgstr "Getrimmten Text eingefügt"
 
-#: cd_ext.py:1458
+#: cd_ext.py:1483
 msgid "Need selection"
 msgstr "Brauche eine Auswahl"
 
-#: cd_ext.py:1470
+#: cd_ext.py:1495
 msgid "Text already trimmed"
 msgstr "Text bereits getrimmt"
 
-#: cd_ext.py:1475
+#: cd_ext.py:1500
 msgid "Text trimmed"
 msgstr "Text getrimmt"
 
-#: cd_ext.py:1482
+#: cd_ext.py:1507
 msgid "Enter string to fill selection"
 msgstr "String zum Ausfüllen der Auswahl eingeben"
 
-#: cd_ext.py:1497
+#: cd_ext.py:1522
 #, python-format
 msgid "Changed %d selection(s)"
 msgstr "%d Auswahl(en) geändert"
 
-#: cd_ext.py:1499
+#: cd_ext.py:1524
 msgid "Need single-line selection(s)"
 msgstr "Brauche einzeilige Auswahl(en)"
 
-#: cd_ext.py:1516
+#: cd_ext.py:1541
 msgid "Character hex code, optional 0x prefix:"
 msgstr "Zeichencode hex, optional 0x Präfix:"
 
-#: cd_ext.py:1520 cd_ext.py:1531
+#: cd_ext.py:1545 cd_ext.py:1556
 msgid "Not valid hex code: "
 msgstr "Kein gültiger Hex-Code: "
 
-#: cd_ext.py:1536
+#: cd_ext.py:1561
 msgid "Character inserted: U+"
 msgstr "Zeichen eingefügt: U+"
 
-#: cd_ext.py:1554
+#: cd_ext.py:1566
+msgid "Duplication"
+msgstr "Verdopplung"
+
+#: cd_ext.py:1618
 msgid "Name to save splitters layout"
 msgstr "Name zum Speichern des Splitterfenster-Layouts"
 
-#: cd_ext.py:1557
+#: cd_ext.py:1621
 #, python-brace-format
 msgid "Layout with name \"{nm}\" already exists. Replace?"
 msgstr "Ein Layout namens \"{nm}\" gibt's bereits. Ersetzen?"
 
-#: cd_ext.py:1578
+#: cd_ext.py:1642
 msgid "No saved layout"
 msgstr "Kein gespeichertes Layout"
 
-#: cd_ext.py:1585
+#: cd_ext.py:1649
 msgid "Remove layout?"
 msgstr "Layout entfernen?"
 
-#: cd_ext.py:1585
+#: cd_ext.py:1649
 msgid "Restore layout?"
 msgstr "Layout wiederherstellen?"
 
-#: cd_ext.py:1608
+#: cd_ext.py:1672
 msgid "Restored layout: "
 msgstr "Wiederhergestelltes Layout: "
 
-#: cd_ext.py:1794
+#: cd_ext.py:1853
 msgid "Entered the same filename"
 msgstr "Gleichen Dateinamen eingegeben"
 
-#: cd_ext.py:1797
+#: cd_ext.py:1856
 msgid "Directory separator char is not allowed"
 msgstr "Verzeichnistrennzeichen ist nicht erlaubt"
 
-#: cd_ext.py:1800
+#: cd_ext.py:1859
+#, python-brace-format
 msgid ""
 "There is directory with name:\n"
 "{}\n"
@@ -240,7 +256,8 @@ msgstr ""
 "\n"
 "Bitte einen anderen Namen vergeben."
 
-#: cd_ext.py:1803
+#: cd_ext.py:1862
+#, python-brace-format
 msgid ""
 "File\n"
 "{}\n"
@@ -254,25 +271,26 @@ msgstr ""
 "\n"
 "Ersetzen?"
 
-#: cd_ext.py:1811
+#: cd_ext.py:1870
 msgid "Rename file"
 msgstr "Datei umbenennen"
 
-#: cd_ext.py:1817
+#: cd_ext.py:1876
 msgid "Enter n&ew file name:"
 msgstr "N&euen Dateinamen eingeben:"
 
-#: cd_ext.py:1821 cd_ext_find_repl.py:1255 cd_ext_find_repl.py:1435
-#: cd_ext_find_repl.py:1787
+#: cd_ext.py:1880 cd_ext_find_repl.py:1261 cd_ext_find_repl.py:1441
+#: cd_ext_find_repl.py:1796
 msgid "OK"
 msgstr "OK"
 
-#: cd_ext.py:1822 cd_ext.py:1985 cd_ext.py:2100 cd_ext_find_repl.py:1254
-#: cd_ext_find_repl.py:1436 cd_ext_find_repl.py:1788 cd_kv_dlg.py:1930
+#: cd_ext.py:1881 cd_ext.py:2048 cd_ext.py:2169 cd_ext_find_repl.py:1260
+#: cd_ext_find_repl.py:1442 cd_ext_find_repl.py:1797 cd_kv_dlg.py:1931
 msgid "Cancel"
 msgstr "Abbrechen"
 
-#: cd_ext.py:1853
+#: cd_ext.py:1912
+#, python-brace-format
 msgid ""
 "Could not save the file as:\n"
 "{}"
@@ -280,201 +298,208 @@ msgstr ""
 "Kann die Datei nicht unter diesem Namen speichern:\n"
 "{}"
 
-#: cd_ext.py:1869
+#: cd_ext.py:1928
 msgid "Save file first"
 msgstr "Zuerst die Datei speichern"
 
-#: cd_ext.py:1877
+#: cd_ext.py:1936
 msgid "No need to do anything"
 msgstr "Keine Aktion erforderlich"
 
-#: cd_ext.py:1881
+#: cd_ext.py:1940
 msgid "Reopened in text editor"
 msgstr "Neu geladen im Text-Editor"
 
-#: cd_ext.py:1884
+#: cd_ext.py:1943
 msgid "Reopened in hex viewer"
 msgstr "Neu geladen in der Hex-Ansicht"
 
-#: cd_ext.py:1889
+#: cd_ext.py:1948
 msgid "Warning: the command needs a named tab."
 msgstr "Warnung: Der Befehl braucht einen benannten Dateireiter."
 
-#: cd_ext.py:1925
+#: cd_ext.py:1988
 msgid "sorted by time"
 msgstr "sortiert nach Zeit"
 
-#: cd_ext.py:1926
+#: cd_ext.py:1989
 msgid "sorted by path"
 msgstr "sortiert nach Pfad"
 
-#: cd_ext.py:1927
+#: cd_ext.py:1990
 msgid "sorted by last closed"
 msgstr "sortiert nach Zuletzt geschlossen"
 
-#: cd_ext.py:1930
+#: cd_ext.py:1993
 msgid "sorted by name"
 msgstr "sortiert nach Name"
 
-#: cd_ext.py:1933
+#: cd_ext.py:1996
 msgid "Recent files:"
 msgstr "Zuletzt verwendete Dateien:"
 
-#: cd_ext.py:1941
+#: cd_ext.py:2004
 msgid "<Show \"name (path)\">"
 msgstr "<\"Namen (Pfad)\" anzeigen>"
 
-#: cd_ext.py:1942
+#: cd_ext.py:2005
 msgid "<Show \"path/name\">"
 msgstr "<\"Pfad/Namen\" anzeigen>"
 
-#: cd_ext.py:1943
+#: cd_ext.py:2006
 msgid "<Sort by path>"
 msgstr "<Nach Pfad sortieren>"
 
-#: cd_ext.py:1944
+#: cd_ext.py:2007
 msgid "<Sort by name>"
 msgstr "<Nach Name sortieren>"
 
-#: cd_ext.py:1945
+#: cd_ext.py:2008
 msgid "<Sort by time>"
 msgstr "<Nach Zeit sortieren>"
 
-#: cd_ext.py:1946
+#: cd_ext.py:2009
 msgid "<Sort by last closed>"
 msgstr "<Nach Zuletzt geschlossen sortieren>"
 
-#: cd_ext.py:1975
+#: cd_ext.py:2038
 msgid "Mask(s) for filename (\"*\" - all files; \"*.txt *.bat\" - two masks)"
 msgstr "Mask(en) für Dateinamen (\"*\" - Alle Dateien; \"*.txt *.bat\" - 2 Masken)"
 
-#: cd_ext.py:1977
+#: cd_ext.py:2040
 msgid "Non-text files:"
-msgstr "Nichttext-Dateien:"
+msgstr "Nicht-Textdateien:"
 
-#: cd_ext.py:1978
+#: cd_ext.py:2041
 msgid "View in &text mode"
-msgstr "Im &Textmodus betrachten"
+msgstr "Anzeigen im &Textmodus"
 
-#: cd_ext.py:1979
+#: cd_ext.py:2042
 msgid "View in &binary mode"
-msgstr "Im &Binärmodus betrachten"
+msgstr "Anzeigen im &Binärmodus"
 
-#: cd_ext.py:1980
+#: cd_ext.py:2043
 msgid "View in &hex mode"
-msgstr "Im &Hex-Modus betrachten"
+msgstr "Anzeigen im &Hex-Modus"
 
-#: cd_ext.py:1981
+#: cd_ext.py:2044
 msgid "View in &unicode mode"
-msgstr "Im &Unicode-Modus betrachten"
+msgstr "Anzeigen im &Unicode-Modus"
 
-#: cd_ext.py:1982
+#: cd_ext.py:2045
 msgid "View in un&icode/hex mode"
-msgstr "Im Un&icode-/Hex-Modus betrachten"
+msgstr "Anzeigen im Un&icode-/Hex-Modus"
 
-#: cd_ext.py:1983
+#: cd_ext.py:2046
 msgid "Do &not open"
 msgstr "&Nicht öffnen"
 
-#: cd_ext.py:1984 cd_ext.py:2099
+#: cd_ext.py:2047 cd_ext.py:2168
 msgid "&OK"
 msgstr "&OK"
 
-#: cd_ext.py:2022
+#: cd_ext.py:2085
+#, python-brace-format
 msgid "Open {} file(s) from {} folder(s)?{}"
 msgstr "{} Datei(en) aus {} Verzeichnis(sen) öffnen?{}"
 
-#: cd_ext.py:2041
+#: cd_ext.py:2104
 msgid "No file to open."
 msgstr "Keine Datei zu öffnen."
 
-#: cd_ext.py:2043
+#: cd_ext.py:2106
 msgid ""
 "Text is modified!\n"
 "Command will use file content from disk.\n"
 "\n"
 "Continue?"
 msgstr ""
-"Der Text ist geändert!\n"
+"Der Text ist verändert!\n"
 "Der Befehl verwendet jetzt den Dateiinhalt vom Laufwerk.\n"
 "\n"
 "Weiter?"
 
-#: cd_ext.py:2064
+#: cd_ext.py:2127
 msgid "Error: "
 msgstr "Fehler: "
 
-#: cd_ext.py:2076 cd_ext.py:2083
+#: cd_ext.py:2145 cd_ext.py:2152
 msgid "Cannot save"
 msgstr "Speichern nicht möglich"
 
-#: cd_ext.py:2081
+#: cd_ext.py:2150
 msgid "Saved:"
-msgstr "Gespeichert:"
+msgstr "Gespeichert"
 
-#: cd_ext.py:2092
+#: cd_ext.py:2161
 msgid "Save editors to a single file"
 msgstr "Dateireiter in eine einzelne Datei speichern"
 
-#: cd_ext.py:2095
+#: cd_ext.py:2164
 msgid "Save all tabs (including not visible)"
 msgstr "Alle Dateireiter (auch unsichtbare) speichern"
 
-#: cd_ext.py:2096
+#: cd_ext.py:2165
 msgid "Save visible editors in all groups"
 msgstr "Sichtbare Dateireiter aller Gruppen speichern"
 
-#: cd_ext.py:2097
+#: cd_ext.py:2166
 msgid "Separator line:"
 msgstr "Trennlinie:"
 
-#: cd_ext.py:2117
+#: cd_ext.py:2186
 msgid "saved.txt"
 msgstr "Gespeichert.txt"
 
-#: cd_ext.py:2124
+#: cd_ext.py:2193
 msgid "Saved: "
 msgstr "Gespeichert: "
 
-#: cd_ext.py:2134
+#: cd_ext.py:2203
+#, python-brace-format
 msgid "Removed characters: {}"
 msgstr "Gelöschte Zeichen: {}"
 
-#: cd_ext.py:2146
+#: cd_ext.py:2215
+#, python-brace-format
 msgid "Removed {} line(s)"
 msgstr "{} Zeile(n) gelöscht"
 
-#: cd_ext.py:2153
+#: cd_ext.py:2222
+#, python-brace-format
 msgid "No lines with \"{}\" were found"
 msgstr "Keine Zeilen mit \"{}\" gefunden"
 
-#: cd_ext.py:2156
+#: cd_ext.py:2225
 msgid "Remove lines containing text:"
 msgstr "Zeilen löschen, die folgenden Text enthalten:"
 
-#: cd_ext.py:2161
+#: cd_ext.py:2230
 msgid "Remove lines containing RegEx:"
 msgstr "Zeilen löschen, die folgenden RegEx-Treffer enthalten:"
 
-#: cd_ext.py:2167
+#: cd_ext.py:2236
 msgid "Incorrect RegEx: "
 msgstr "Ungültiger RegEx: "
 
-#: cd_ext.py:2174
+#: cd_ext.py:2243
 msgid "No tags were found"
 msgstr "Keine <tags> gefunden"
 
-#: cd_ext.py:2181
+#: cd_ext.py:2250
+#, python-brace-format
 msgid "Removed {} tag(s)"
 msgstr "{} <tags> gelöscht"
 
-#: cd_ext.py:2183
+#: cd_ext.py:2252
+#, python-brace-format
 msgid "Removed {} comment(s), {} tag(s)"
 msgstr "{} Kommentare, {} <tags> gelöscht"
 
-#: cd_ext.py:2236
+#: cd_ext.py:2305
+#, python-brace-format
 msgid "Folded {} range(s)"
-msgstr "{} Bereich(e) gefaltet"
+msgstr "{} Bereich(e) eingeklappt"
 
 #: cd_ext_find_repl.py:45
 msgid "Replace all in Lines"
@@ -488,7 +513,7 @@ msgstr "(Suchbegriff in erstes Feld eingeben)"
 msgid ""
 "\n"
 "• [Shift+]Enter in \"Find\" field to search [previous] next fragment.\n"
-"• Ctlr+Down/Up to copy pattern lower/upper.\n"
+"• Ctrl+Down/Up to copy pattern lower/upper.\n"
 "• Command \"Restore initial selection\" (Shift+Esc) tries to restore only first of initial carets.\n"
 "• RegExp engine from CudaText is used. Names of RegEx sub-groups are $1, $2...\n"
 "    "
@@ -559,6 +584,7 @@ msgid "A&LL"
 msgstr "A&LLE"
 
 #: cd_ext_find_repl.py:214
+#, python-brace-format
 msgid "Activate kit \"{}\""
 msgstr "Bausatz \"{}\" aktivieren"
 
@@ -579,6 +605,7 @@ msgid "&Change kits order..."
 msgstr "Reihenfolge der Bausätze ändern..."
 
 #: cd_ext_find_repl.py:229
+#, python-brace-format
 msgid "Replace A&LL for all pairs (#{}) of the kit..."
 msgstr "A&LLE ersetzen für alle Paare (#{}) des Bausatzes..."
 
@@ -636,11 +663,11 @@ msgstr "Hilfe - &Anleitung im Browser anzeigen"
 
 #: cd_ext_find_repl.py:251 cd_ext_find_repl.py:1074 cd_ext_tree.py:239
 msgid "Find &previous"
-msgstr "&Weitersuchen"
+msgstr "Rückwärts suchen"
 
 #: cd_ext_find_repl.py:252 cd_ext_find_repl.py:1075 cd_ext_tree.py:240
 msgid "F&ind next"
-msgstr "Rückwärts suchen"
+msgstr "&Weitersuchen"
 
 #: cd_ext_find_repl.py:256
 msgid "Copy down: Find->Replace"
@@ -679,6 +706,7 @@ msgid "Select kit to Replace ALL"
 msgstr "Bausatz für \"ALLE ersetzen\" auswählen"
 
 #: cd_ext_find_repl.py:417
+#, python-brace-format
 msgid "Remove kit {}"
 msgstr "Bausatz {} entfernen"
 
@@ -735,6 +763,7 @@ msgid "New kit"
 msgstr "Neuer Bausatz"
 
 #: cd_ext_find_repl.py:487
+#, python-brace-format
 msgid "Content of kit ({})"
 msgstr "Inhalt von Bausatz ({})"
 
@@ -758,7 +787,7 @@ msgstr "&Name:"
 msgid "&ы"
 msgstr "&ы"
 
-#: cd_ext_find_repl.py:503 cd_ext_find_repl.py:586 cd_kv_dlg.py:1929
+#: cd_ext_find_repl.py:503 cd_ext_find_repl.py:586 cd_kv_dlg.py:1930
 msgid "&Save"
 msgstr "&Speichern"
 
@@ -788,7 +817,7 @@ msgstr "Fehler: Reihenfolge der Zeilen - Zeile "
 
 #: cd_ext_find_repl.py:557
 msgid "Error: kit name repeated - "
-msgstr "Fehler: Wiederholter Bausatzname - "
+msgstr "Fehler: Bausatzname wiederholt - "
 
 #: cd_ext_find_repl.py:566 cd_ext_find_repl.py:571
 msgid "Error: empty Find pattern for kit - "
@@ -807,14 +836,17 @@ msgid "?"
 msgstr "?"
 
 #: cd_ext_find_repl.py:623 cd_ext_find_repl.py:642
+#, python-brace-format
 msgid "Loaded pair {}/{}"
 msgstr "Geladenes Paar {}/{}"
 
 #: cd_ext_find_repl.py:681
+#, python-brace-format
 msgid "No pairs in kit \"{}\""
 msgstr "Keine Paare in Bausatz \"{}\""
 
 #: cd_ext_find_repl.py:690
+#, python-brace-format
 msgid ""
 "{}? {}\n"
 "   {}\n"
@@ -825,10 +857,12 @@ msgstr ""
 "   {}"
 
 #: cd_ext_find_repl.py:692
+#, python-brace-format
 msgid "No fragments to replace with kit \"{}\""
 msgstr "Keine Fragmente zu ersetzen durch Bausatz \"{}\""
 
 #: cd_ext_find_repl.py:697
+#, python-brace-format
 msgid "Replace ALL for kit (\"{}\")"
 msgstr "ALLE ersetzen für Bausatz (\"{}\")"
 
@@ -841,6 +875,7 @@ msgid "No"
 msgstr "Nein"
 
 #: cd_ext_find_repl.py:713
+#, python-brace-format
 msgid ""
 "{}! {}\n"
 "   {}\n"
@@ -851,6 +886,7 @@ msgstr ""
 "   {}"
 
 #: cd_ext_find_repl.py:714
+#, python-brace-format
 msgid "Results for kit (\"{}\")"
 msgstr "Ergebnis für Bausatz (\"{}\")"
 
@@ -867,10 +903,12 @@ msgid "Not found"
 msgstr "Nicht gefunden"
 
 #: cd_ext_find_repl.py:767
+#, python-brace-format
 msgid "Replaces made: {}. "
 msgstr "Erfolgte Ersetzungen: {}. "
 
 #: cd_ext_find_repl.py:770
+#, python-brace-format
 msgid "Replaces made: {}"
 msgstr "Erfolgte Ersetzungen: {}"
 
@@ -881,11 +919,11 @@ msgstr "Suchen in Zeilen"
 #: cd_ext_find_repl.py:787
 msgid ""
 "\n"
-"• Search \"in Lines\" starts immediately (if focus in the left edit) or on Enter or Shift+Enter (if focus in the right edit).\n"
-"• A found fragment after first caret will be selected.\n"
+"• Search \"in Lines\" starts immediately (if focus is in the left field) or on Enter or Shift+Enter (if focus is in the right field).\n"
+"• The found fragment, after first caret, will be selected.\n"
 "• All found fragments are remembered and dialog can jump over them by [Shift+]Enter or by menu commands.\n"
-"• Ctlr+Right (or Alt+Right) copies text from the left edit to the right.\n"
-"• Ctlr+Left (or Alt+Left) copies text from the right edit to the left.\n"
+"• Ctrl+Right (or Alt+Right) copies text from the left edit to the right.\n"
+"• Ctrl+Left (or Alt+Left) copies text from the right edit to the left.\n"
 "• Option \".*\" (regular expression) allows to use Python reg.ex. See \"docs.python.org/3/library/re.html\".\n"
 "• Option \"w\" (whole words) is ignored if entered string contains not a word.\n"
 "• If option \"Instant search\" (in menu) is tuned on, search result will be updated on start and after each change of pattern.\n"
@@ -896,7 +934,7 @@ msgstr ""
 "\n"
 "• \"In Zeilen\" suchen startet mit Enter oder Shift+Enter oder sofort (falls \"Inkrementelle Suche\" eingeschaltet ist).\n"
 "\n"
-"• Ein hinter dem ersten Cursor gefundener Treffer wird ausgewählt.\n"
+"• Der hinter dem ersten Cursor gefundener Treffer wird ausgewählt.\n"
 "\n"
 "• Alle Suchtreffer werden vorgemerkt und der Dialog kann sie anspringen per (Shift+)Enter oder via Menübefehle.\n"
 "\n"
@@ -912,6 +950,7 @@ msgstr ""
 "    "
 
 #: cd_ext_find_repl.py:826
+#, python-brace-format
 msgid "Left input: at least {} chars. Right input: ENTER."
 msgstr "Eingabe links: min. {} Zeichen; rechts: [Enter]."
 
@@ -924,6 +963,7 @@ msgid "Instant search - minimal length"
 msgstr "Inkrementelle Suche, min. Zeichen"
 
 #: cd_ext_find_repl.py:1067
+#, python-brace-format
 msgid "&Minimal length of instant-search (left) field: {}..."
 msgstr "&Mindestlänge des Schnellsuchfeldes (links): {}..."
 
@@ -963,73 +1003,77 @@ msgstr "Keine Textauswahl zu ersetzen"
 msgid "No clipped text to replace"
 msgstr "Kein Schnipseltext zu ersetzen"
 
-#: cd_ext_find_repl.py:1242
+#: cd_ext_find_repl.py:1248
 msgid "Set carets aligned as column"
-msgstr "Multi-Cursor ausgerichtet wie Spalte setzen"
+msgstr "Multi-Cursor an Spalte angepasst setzen"
 
-#: cd_ext_find_repl.py:1244
+#: cd_ext_find_repl.py:1250
 msgid "At &line:"
 msgstr "Bei &Zeile:"
 
-#: cd_ext_find_repl.py:1246
+#: cd_ext_find_repl.py:1252
 msgid "At &column:"
 msgstr "Bei &Spalte:"
 
-#: cd_ext_find_repl.py:1248
+#: cd_ext_find_repl.py:1254
 msgid "&Height in lines:"
 msgstr "&Höhe in Zeilen:"
 
-#: cd_ext_find_repl.py:1250
+#: cd_ext_find_repl.py:1256
 msgid "&Width of selection:"
 msgstr "&Breite der Auswahl:"
 
-#: cd_ext_find_repl.py:1252
+#: cd_ext_find_repl.py:1258
 msgid "&Keep existing caret(s)"
 msgstr "&Vorhandene Cursor beibehalten"
 
-#: cd_ext_find_repl.py:1274
+#: cd_ext_find_repl.py:1280
+#, python-brace-format
 msgid "Added {} caret(s)"
 msgstr "{} Cursor hinzugefügt"
 
-#: cd_ext_find_repl.py:1287 cd_ext_find_repl.py:1354
+#: cd_ext_find_repl.py:1293 cd_ext_find_repl.py:1360
+#, python-brace-format
 msgid "{} works with multiline selection"
 msgstr "{} funktioniert mit mehrzeiliger Auswahl"
 
-#: cd_ext_find_repl.py:1298
+#: cd_ext_find_repl.py:1304
 msgid "Converted to column block"
 msgstr "Umgewandelt in Spaltenblock"
 
-#: cd_ext_find_repl.py:1328
+#: cd_ext_find_repl.py:1334
 msgid "Make selection first"
 msgstr "Bitte zuerst etwas auswählen"
 
-#: cd_ext_find_repl.py:1330
+#: cd_ext_find_repl.py:1336
 msgid "Reversed 1 fragment"
 msgstr "1 Fragment umgekehrt"
 
-#: cd_ext_find_repl.py:1332
+#: cd_ext_find_repl.py:1338
+#, python-brace-format
 msgid "Reversed {} fragments"
 msgstr "{} Fragmente umgekehrt"
 
-#: cd_ext_find_repl.py:1355
+#: cd_ext_find_repl.py:1361
 msgid "Enter separator string"
 msgstr "Separator-String eingeben"
 
-#: cd_ext_find_repl.py:1364
+#: cd_ext_find_repl.py:1370
+#, python-brace-format
 msgid "No separator '{}' in selected lines"
 msgstr "Kein Separator '{}' in den ausgewählten Zeilen"
 
-#: cd_ext_find_repl.py:1369
+#: cd_ext_find_repl.py:1375
 msgid "Text change not needed"
 msgstr "Textänderung nicht nötig"
 
-#: cd_ext_find_repl.py:1380 cd_ext_find_repl.py:1588 cd_ext_find_repl.py:1624
-#: cd_ext_find_repl.py:1722 cd_ext_find_repl.py:1759 cd_ext_find_repl.py:1774
-#: cd_ext_find_repl.py:1970
+#: cd_ext_find_repl.py:1386 cd_ext_find_repl.py:1595 cd_ext_find_repl.py:1633
+#: cd_ext_find_repl.py:1731 cd_ext_find_repl.py:1768 cd_ext_find_repl.py:1783
+#: cd_ext_find_repl.py:1979
 msgid "Need to update application"
-msgstr "Anwendungs-Update erforderlich"
+msgstr "Programm-Update erforderlich"
 
-#: cd_ext_find_repl.py:1397
+#: cd_ext_find_repl.py:1403
 msgid ""
 "\n"
 "To specify two/four/eight blanks enter\n"
@@ -1051,7 +1095,7 @@ msgstr ""
 "Tabulator angeben durch Eingabe von \"t\".\n"
 "                  "
 
-#: cd_ext_find_repl.py:1417
+#: cd_ext_find_repl.py:1423
 msgid ""
 "Fill \"Old step\".\n"
 "\n"
@@ -1059,7 +1103,7 @@ msgstr ""
 "Feld \"Alter Einzugsschritt\" ausfüllen.\n"
 "\n"
 
-#: cd_ext_find_repl.py:1420
+#: cd_ext_find_repl.py:1426
 msgid ""
 "Fill \"New step\".\n"
 "\n"
@@ -1067,147 +1111,151 @@ msgstr ""
 "Feld \"Neuer Einzugsschritt\" ausfüllen.\n"
 "\n"
 
-#: cd_ext_find_repl.py:1426
+#: cd_ext_find_repl.py:1432
+#, python-brace-format
 msgid "Reindent selected lines ({})"
 msgstr "Ausgewählte Zeilen ({}) neu einrücken"
 
-#: cd_ext_find_repl.py:1431
+#: cd_ext_find_repl.py:1437
 msgid "&Old indent step:"
 msgstr "&Alter Einzugsschritt:"
 
-#: cd_ext_find_repl.py:1433
+#: cd_ext_find_repl.py:1439
 msgid "&New indent step:"
 msgstr "&Neuer Einzugsschritt:"
 
-#: cd_ext_find_repl.py:1447
+#: cd_ext_find_repl.py:1453
 msgid "Reindent skipped"
 msgstr "Neueinrücken übersprungen"
 
-#: cd_ext_find_repl.py:1477
+#: cd_ext_find_repl.py:1483
 msgid "Need selected lines"
 msgstr "Brauche ausgewählte Zeilen"
 
-#: cd_ext_find_repl.py:1482
+#: cd_ext_find_repl.py:1488
 msgid "Need more than one selected lines"
 msgstr "Brauche mehr als eine ausgewählte Zeile"
 
-#: cd_ext_find_repl.py:1503
+#: cd_ext_find_repl.py:1509
 msgid "Required normal selection(s)"
 msgstr "Normale Auswahl(en) erforderlich"
 
-#: cd_ext_find_repl.py:1543
+#: cd_ext_find_repl.py:1549
+#, python-brace-format
 msgid "Aligned selection for {} of {} caret(s)"
 msgstr "Ausgerichtete Auswahl für {} von {} Cursor"
 
-#: cd_ext_find_repl.py:1546
+#: cd_ext_find_repl.py:1552
 msgid "Nothing to align"
 msgstr "Nichts auszurichten"
 
-#: cd_ext_find_repl.py:1553
+#: cd_ext_find_repl.py:1559
 msgid "Fail to use Tab to align"
 msgstr "Ausrichten per Tabulator gescheitert"
 
-#: cd_ext_find_repl.py:1555 cd_ext_find_repl.py:2059
+#: cd_ext_find_repl.py:1561 cd_ext_find_repl.py:2068
 msgid "Align by margin value:"
 msgstr "Ausrichten am Randwert:"
 
-#: cd_ext_find_repl.py:1611
+#: cd_ext_find_repl.py:1617
 msgid "Joined line with next line"
 msgstr "Zeile mit nächster Zeile verbunden"
 
-#: cd_ext_find_repl.py:1622
+#: cd_ext_find_repl.py:1628
 msgid "Joined selected lines"
 msgstr "Ausgewählte Zeilen verbunden"
 
-#: cd_ext_find_repl.py:1635 cd_ext_find_repl.py:1641
+#: cd_ext_find_repl.py:1644 cd_ext_find_repl.py:1650
 msgid "No duplicate spaces"
 msgstr "Keine doppelten Leerzeichen"
 
-#: cd_ext_find_repl.py:1638 cd_ext_find_repl.py:1646
+#: cd_ext_find_repl.py:1647 cd_ext_find_repl.py:1655
+#, python-brace-format
 msgid "Deleted spaces: {}"
 msgstr "Gelöschte Leerzeichen: {}"
 
-#: cd_ext_find_repl.py:1725
+#: cd_ext_find_repl.py:1734
 msgid "Margin value:"
 msgstr "Randwert:"
 
-#: cd_ext_find_repl.py:1732
+#: cd_ext_find_repl.py:1741
 msgid "Incorrect margin value: "
 msgstr "Ungültiger Randwert: "
 
-#: cd_ext_find_repl.py:1735 cd_ext_find_repl.py:2050
+#: cd_ext_find_repl.py:1744 cd_ext_find_repl.py:2059
 msgid "Need lexer active"
 msgstr "Brauche einen aktiven Lexer"
 
-#: cd_ext_find_repl.py:1737 cd_ext_find_repl.py:2053
+#: cd_ext_find_repl.py:1746 cd_ext_find_repl.py:2062
 msgid "Need lexer with line-comment chars"
 msgstr "Brauche einen Lexer mit Zeilenkommentarzeichen"
 
-#: cd_ext_find_repl.py:1742
+#: cd_ext_find_repl.py:1751
 msgid "Current line is not line-comment"
 msgstr "Die aktuelle Zeile ist kein Zeilenkommentar"
 
-#: cd_ext_find_repl.py:1763
+#: cd_ext_find_repl.py:1772
 msgid "Set the margin via \"Plugins / Cuda-Ext / Paragraph / Align: Configure...\""
 msgstr "Setzen Sie den Rand via \"Plug-ins / Cuda-Erweiterung / Paragraph / Ausrichten: Konfigurieren...\""
 
-#: cd_ext_find_repl.py:1780
+#: cd_ext_find_repl.py:1789
 msgid "Re-wrap lines"
 msgstr "Zeilen neu umbrechen"
 
-#: cd_ext_find_repl.py:1782
+#: cd_ext_find_repl.py:1791
 msgid "&Margin:"
 msgstr "&Rand:"
 
-#: cd_ext_find_repl.py:1784
+#: cd_ext_find_repl.py:1793
 msgid "&Comment sign:"
 msgstr "&Kommentarzeichen:"
 
-#: cd_ext_find_repl.py:1786
+#: cd_ext_find_repl.py:1795
 msgid "&Keep indent"
 msgstr "&Einzug beibehalten"
 
-#: cd_ext_find_repl.py:1798
+#: cd_ext_find_repl.py:1807
 msgid "Not digit margin"
 msgstr "Kein Randwert"
 
-#: cd_ext_find_repl.py:1850
+#: cd_ext_find_repl.py:1859
 msgid "Separator char:"
 msgstr "Trennzeichen:"
 
-#: cd_ext_find_repl.py:1853
+#: cd_ext_find_repl.py:1862
 msgid "Wrong separator char"
 msgstr "Falsches Trennzeichen"
 
-#: cd_ext_find_repl.py:1884 cd_ext_find_repl.py:1888
+#: cd_ext_find_repl.py:1893 cd_ext_find_repl.py:1897
 msgid "No selection"
 msgstr "Keine Auswahl"
 
-#: cd_ext_find_repl.py:1912
+#: cd_ext_find_repl.py:1921
+#, python-brace-format
 msgid "Replaced {} line(s)"
 msgstr "{} Zeile(n) ersetzt"
 
-#: cd_ext_find_repl.py:1921
+#: cd_ext_find_repl.py:1930
 msgid "Command does only work with multi-carets"
 msgstr "Der Befehl funktioniert nur mit Multi-Cursor"
 
-#: cd_ext_find_repl.py:1925
+#: cd_ext_find_repl.py:1934
 msgid "This command cannot handle selection(s)"
 msgstr "Dieser Befehl kann keine Auswahl(en) behandeln"
 
-#: cd_ext_find_repl.py:2058
+#: cd_ext_find_repl.py:2067
 msgid "Align comments"
 msgstr "Kommentare ausrichten"
 
-#: cd_ext_find_repl.py:2060
+#: cd_ext_find_repl.py:2069
 msgid "Minimal allowed column pos:"
-msgstr "Kleinste erlaubte Spaltenposition:"
+msgstr "Minimal erlaubte Spaltenposition: "
 
-#: cd_ext_find_repl.py:2068
+#: cd_ext_find_repl.py:2077
 msgid "Incorrect number(s) entered: "
-msgstr "Ungültige Nummer(n) eingegeben: "
+msgstr "Ungültige Zahlen eingegeben: "
 
-#: cd_ext_find_repl.py:2074
+#: cd_ext_find_repl.py:2083
 msgid "Aligned comments: "
 msgstr "Ausgerichtete Kommentare: "
 
@@ -1233,6 +1281,7 @@ msgid "Cannot arrange tabs with single group"
 msgstr "Kann keine Dateireiter mit Einzelgruppe anordnen"
 
 #: cd_ext_tabs.py:323
+#, python-brace-format
 msgid "Arranged {} tab(s) across {} group(s)"
 msgstr "{} Dateireiter über {} Gruppe(n) hinweg angeordnet"
 
@@ -1241,6 +1290,7 @@ msgid "What tab number to activate? Input: [group:]number"
 msgstr "Welchen Dateireiter aktivieren? Eingabe: [Gruppe:]Nummer"
 
 #: cd_ext_tabs.py:340
+#, python-brace-format
 msgid "No tab \"{}\""
 msgstr "Kein Dateireiter \"{}\""
 
@@ -1249,16 +1299,22 @@ msgid "No files in group"
 msgstr "Keine Dateien in der Gruppe"
 
 #: cd_ext_tabs.py:394
+#, python-brace-format
 msgid "Closed {} untitled tab(s)"
 msgstr "{} unbenannte Dateireiter geschlossen"
 
 #: cd_ext_tabs.py:399 cd_ext_tabs.py:407
 msgid "Not a paired ui-tab"
-msgstr "Kein paarweiser UI-Dateireiter"
+msgstr "Kein Dateireiter-Paar"
 
 #: cd_ext_tabs.py:411
 msgid "Paired ui-tab has modified file(s)"
-msgstr "Paarweiser UI-Dateireiter enthält geänderte Datei(en)"
+msgstr "Dateireiter-Paar enthält geänderte Datei(en)"
+
+#: cd_ext_tabs.py:450
+#, python-format
+msgid "Sorted UI-tabs in %d group(s)"
+msgstr "Dateireiter in %d Gruppe(n) sortiert"
 
 #: cd_ext_tree.py:102
 msgid "No items in Code Tree"
@@ -1365,10 +1421,10 @@ msgstr "Umlaufend suchen"
 msgid "Fail. Use only for python file."
 msgstr "Gescheitert. Nur für eine Python-Datei verwenden."
 
-#: cd_kv_dlg.py:1881
+#: cd_kv_dlg.py:1882
 msgid "Apply the tunings to controls of all dialogs."
 msgstr "Die Justierungen auf Kontrollobjekte aller Dialoge anwenden."
 
-#: cd_kv_dlg.py:1933
+#: cd_kv_dlg.py:1934
 msgid "Tuning text vertical alignment for control pairs"
 msgstr "Senkrechte Textausrichtung für Kontrollobjekt-Paare justieren"

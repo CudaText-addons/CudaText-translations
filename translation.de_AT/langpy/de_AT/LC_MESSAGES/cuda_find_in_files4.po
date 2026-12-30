@@ -3,685 +3,694 @@
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
-#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: find_in_files4 v4.8.07\n"
-"POT-Creation-Date: 2021-08-25 16:21+0200\n"
-"PO-Revision-Date: 2021-08-25 16:21+0200\n"
-"Last-Translator: Markus Feichtinger <mafei at gmx dot at>\n"
+"Project-Id-Version: find_in_files4 v4.8.26\n"
+"POT-Creation-Date: 2026-12-15 23:51+0100\n"
+"PO-Revision-Date: 2026-12-15 23:51+0100\n"
+"Last-Translator: Markus Feichtinger <mafei.gmx.at>\n"
 "Language: de_AT\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: cd_fif4.py:265
+#: cd_fif4.py:287
 msgid "<path:r>:line"
 msgstr "<path:r>:line"
 
-#: cd_fif4.py:266
+#: cd_fif4.py:288
 msgid "<path>#N/<r>:line"
 msgstr "<path>#N/<r>:line"
 
-#: cd_fif4.py:267
+#: cd_fif4.py:289
 msgid "<dir>#N/<file:r>:line"
 msgstr "<dir>#N/<file:r>:line"
 
-#: cd_fif4.py:296
+#: cd_fif4.py:318
 msgid "To view/edit options install plugin \"Options Editor\""
 msgstr "Fürs Anzeigen/Bearbeiten der Optionen bitte das Plug-in \"Options Editor\" installieren"
 
-#: cd_fif4.py:303
+#: cd_fif4.py:325
+#, python-brace-format
 msgid "[{}] Options"
 msgstr "[{}]-Optionen"
 
-#: cd_fif4.py:328
+#: cd_fif4.py:350
 msgid "Hotkeys"
 msgstr "Tastenkürzel"
 
-#: cd_fif4.py:328 cd_fif4_cs.py:44 cd_fif4_cs.py:51 cd_fif4_cs.py:57
+#: cd_fif4.py:350 cd_fif4_cs.py:44 cd_fif4_cs.py:51 cd_fif4_cs.py:57
 #: cd_fif4_cs.py:71 cd_fif4_cs.py:83 cd_fif4_cs.py:89 cd_fif4_cs.py:95
 #: cd_fif4_cs.py:105
 msgid "Search"
 msgstr "Suchen"
 
-#: cd_fif4.py:328 cd_fif4.py:1512
+#: cd_fif4.py:350 cd_fif4.py:1544
 msgid "Replace"
 msgstr "Ersetzen"
 
-#: cd_fif4.py:328 cd_fif4.py:2391 cd_fif4_cs.py:117 cd_fif4_cs.py:128
+#: cd_fif4.py:350 cd_fif4.py:2431 cd_fif4_cs.py:117 cd_fif4_cs.py:128
 #: cd_fif4_cs.py:146 cd_fif4_cs.py:167 cd_fif4_cs.py:185 cd_fif4_cs.py:203
 #: cd_fif4_cs.py:211 cd_fif4_cs.py:219 cd_fif4_cs.py:227 cd_fif4_cs.py:233
-#: cd_fif4_cs.py:239
+#: cd_fif4_cs.py:239 cd_fif4_cs.py:248
 msgid "Results"
 msgstr "Ergebnis"
 
-#: cd_fif4.py:328
+#: cd_fif4.py:350
 msgid "Speed"
 msgstr "Geschwindigkeit"
 
-#: cd_fif4.py:328
+#: cd_fif4.py:350
 msgid "Tricks"
 msgstr "Tricks"
 
-#: cd_fif4.py:328 cd_fif4_cs.py:30
+#: cd_fif4.py:350 cd_fif4_cs.py:30
 msgid "History"
 msgstr "Versionsinfo"
 
-#: cd_fif4.py:330
+#: cd_fif4.py:352
+#, python-brace-format
 msgid "[{}] Help"
 msgstr "[{}]-Hilfe"
 
-#: cd_fif4.py:411
+#: cd_fif4.py:435
 msgid "No presets to run"
 msgstr "Keine Voreinstellungen auszuführen"
 
-#: cd_fif4.py:417
+#: cd_fif4.py:441
 msgid "Choose preset to run"
 msgstr "Voreinstellung zum Ausführen auswählen"
 
-#: cd_fif4.py:429 cd_fif4.py:3811
+#: cd_fif4.py:453 cd_fif4.py:3863
 msgid "detect"
 msgstr "ermitteln"
 
-#: cd_fif4.py:479
+#: cd_fif4.py:504
 msgid "A&ge of files"
 msgstr "Alter der &Dateien"
 
-#: cd_fif4.py:481
+#: cd_fif4.py:506
 msgid "h"
 msgstr "h"
 
-#: cd_fif4.py:481
+#: cd_fif4.py:506
 msgid "d"
 msgstr "t"
 
-#: cd_fif4.py:481
+#: cd_fif4.py:506
 msgid "w"
 msgstr "w"
 
-#: cd_fif4.py:481
+#: cd_fif4.py:506
 msgid "m"
 msgstr "m"
 
-#: cd_fif4.py:481
+#: cd_fif4.py:506
 msgid "y"
 msgstr "j"
 
-#: cd_fif4.py:482
+#: cd_fif4.py:507
 msgid "hour(s)"
 msgstr "Stunde(n)"
 
-#: cd_fif4.py:482
+#: cd_fif4.py:507
 msgid "day(s)"
 msgstr "Tag(e)"
 
-#: cd_fif4.py:482
+#: cd_fif4.py:507
 msgid "week(s)"
 msgstr "Woche(n)"
 
-#: cd_fif4.py:482
+#: cd_fif4.py:507
 msgid "month(s)"
 msgstr "Monat(e)"
 
-#: cd_fif4.py:482
+#: cd_fif4.py:507
 msgid "year(s)"
 msgstr "Jahr(e)"
 
-#: cd_fif4.py:485
+#: cd_fif4.py:510
 msgid "+All subfolders"
 msgstr "+Alle Unterverzeichnisse"
 
-#: cd_fif4.py:485
+#: cd_fif4.py:510
 msgid "Only start dir"
 msgstr "Nur Startverzeichnis"
 
-#: cd_fif4.py:485
+#: cd_fif4.py:510
 msgid "+1 level"
 msgstr "+1 Ebene"
 
-#: cd_fif4.py:485
+#: cd_fif4.py:510
 msgid "+2 levels"
 msgstr "+2 Ebenen"
 
-#: cd_fif4.py:485
+#: cd_fif4.py:510
 msgid "+3 levels"
 msgstr "+3 Ebenen"
 
-#: cd_fif4.py:485
+#: cd_fif4.py:510
 msgid "+4 levels"
 msgstr "+4 Ebenen"
 
-#: cd_fif4.py:485
+#: cd_fif4.py:510
 msgid "+5 levels"
 msgstr "+5 Ebenen"
 
-#: cd_fif4.py:487
+#: cd_fif4.py:512
 msgid "S&ort collected files"
 msgstr "Gesammelte Dateien s&ortieren"
 
-#: cd_fif4.py:488
+#: cd_fif4.py:513
 msgid "Don'&t sort"
 msgstr "Nich&t sortieren"
 
-#: cd_fif4.py:488
+#: cd_fif4.py:513
 msgid "S&ort, newest first"
 msgstr "Nach Datum absteigend s&ortieren"
 
-#: cd_fif4.py:488
+#: cd_fif4.py:513
 msgid "Sort, o&ldest first"
 msgstr "Nach Datum a&ufsteigend sortieren"
 
-#: cd_fif4.py:491
+#: cd_fif4.py:516
 msgid "Skip &hidden/binary files"
 msgstr "Versteckte/&binäre Dateien überspringen"
 
-#: cd_fif4.py:492
+#: cd_fif4.py:517
 msgid "Don'&t skip"
 msgstr "Nich&t überspringen"
 
-#: cd_fif4.py:492
+#: cd_fif4.py:517
 msgid "Skip &hidden"
 msgstr "&Versteckte Dateien überspringen"
 
-#: cd_fif4.py:492
+#: cd_fif4.py:517
 msgid "Skip &binary"
 msgstr "&Binärdateien überspringen"
 
-#: cd_fif4.py:492
+#: cd_fif4.py:517
 msgid "Skip hidden &and binary"
 msgstr "Versteckte &und Binärdateien überspringen"
 
-#: cd_fif4.py:495
+#: cd_fif4.py:520
 msgid "S&yntax elements (slowdown)"
 msgstr "S&yntax-Elemente (zeitintensiv)"
 
-#: cd_fif4.py:496
+#: cd_fif4.py:521
 msgid "Inside &comment"
 msgstr "Innerhalb von &Kommentaren"
 
-#: cd_fif4.py:497
+#: cd_fif4.py:522
 msgid "Outside of c&omment"
 msgstr "Außerhalb von K&ommentaren"
 
-#: cd_fif4.py:498
+#: cd_fif4.py:523
 msgid "Inside literal &string"
 msgstr "Innerhalb von literalen &Strings"
 
-#: cd_fif4.py:499
+#: cd_fif4.py:524
 msgid "Outside of literal s&tring"
 msgstr "Außerhalb von literalen S&trings"
 
-#: cd_fif4.py:774
+#: cd_fif4.py:800
 msgid "Create"
 msgstr "Erstellen"
 
-#: cd_fif4.py:774 cd_fif4.py:1146
+#: cd_fif4.py:800 cd_fif4.py:1172
 msgid "Save"
 msgstr "Speichern"
 
-#: cd_fif4.py:775
+#: cd_fif4.py:801
 msgid "Create new preset"
 msgstr "Neue Voreinstellung erstellen"
 
-#: cd_fif4.py:775
+#: cd_fif4.py:801
 msgid "View preset"
 msgstr "Voreinstellung anzeigen"
 
-#: cd_fif4.py:791
+#: cd_fif4.py:817
 msgid " Form position"
 msgstr " Formularposition"
 
-#: cd_fif4.py:792
+#: cd_fif4.py:818
 msgid " Form sizes and Results height"
 msgstr " Formularmaße und Ergebnishöhe"
 
-#: cd_fif4.py:824
+#: cd_fif4.py:850
 msgid ">Na&me:"
 msgstr ">Na&me:"
 
-#: cd_fif4.py:1079
+#: cd_fif4.py:1105
 msgid "Age:"
 msgstr "Alter:"
 
-#: cd_fif4.py:1082
+#: cd_fif4.py:1108
 msgid "OK"
 msgstr "OK"
 
-#: cd_fif4.py:1083
+#: cd_fif4.py:1109
 msgid "&All ages"
 msgstr "&Jedes Alter"
 
-#: cd_fif4.py:1085
+#: cd_fif4.py:1111
 msgid "Search in files with the age (0 - in all)"
 msgstr "Suchen in Dateien des Alters (0 - in allen)"
 
-#: cd_fif4.py:1108
+#: cd_fif4.py:1134
 msgid "Encoding for files"
 msgstr "Zeichensatz für Dateien"
 
-#: cd_fif4.py:1119
+#: cd_fif4.py:1145
 msgid "Remove all and save?"
 msgstr "Alle entfernen und speichern?"
 
-#: cd_fif4.py:1144
+#: cd_fif4.py:1170
 msgid "&Add"
 msgstr "&Hinzufügen"
 
-#: cd_fif4.py:1145
+#: cd_fif4.py:1171
 msgid "&Remove"
 msgstr "&Entfernen"
 
-#: cd_fif4.py:1150
+#: cd_fif4.py:1176
 msgid "File mask and encodings"
 msgstr "Dateimaske und Zeichensätze"
 
-#: cd_fif4.py:1181
+#: cd_fif4.py:1207
 msgid "(analyze file content)"
 msgstr "(Dateiinhalt analysieren)"
 
-#: cd_fif4.py:1183
+#: cd_fif4.py:1209
 msgid "Source encoding for step"
 msgstr "Quellzeichensatz für Schritt"
 
-#: cd_fif4.py:1198
+#: cd_fif4.py:1224
 msgid "&Before:"
 msgstr "&Darüber:"
 
-#: cd_fif4.py:1200
+#: cd_fif4.py:1226
 msgid "A&fter:"
 msgstr "Dar&unter:"
 
-#: cd_fif4.py:1204
+#: cd_fif4.py:1230
 msgid "Extra context lines"
 msgstr "Extra-Kontextzeilen"
 
-#: cd_fif4.py:1228
+#: cd_fif4.py:1254
 msgid "No yet executed searches"
 msgstr "Noch keine ausgeführten Suchaktionen"
 
-#: cd_fif4.py:1231
+#: cd_fif4.py:1258
 msgid "No more executed searches"
 msgstr "Keine weiteren ausgeführten Suchaktionen"
 
-#: cd_fif4.py:1236
+#: cd_fif4.py:1265
+#, python-brace-format
 msgid "Executed parameters ({}/{}) is restored"
 msgstr "Ausgeführte Parameter ({}/{}) sind wiederhergestellt"
 
-#: cd_fif4.py:1247
+#: cd_fif4.py:1279
 msgid "Preset to apply"
 msgstr "Anzuwendende Voreinstellung"
 
-#: cd_fif4.py:1255
+#: cd_fif4.py:1287
 msgid "Preset is saved:"
 msgstr "Voreinstellung ist gespeichert:"
 
-#: cd_fif4.py:1257
+#: cd_fif4.py:1289
 msgid "No preset"
 msgstr "Keine Voreinstellung"
 
-#: cd_fif4.py:1265
+#: cd_fif4.py:1297
 msgid "Remove preset\n"
 msgstr "Voreinstellung entfernen\n"
 
-#: cd_fif4.py:1267
+#: cd_fif4.py:1299
 msgid "Preset is removed:"
 msgstr "Voreinstellung ist entfernt:"
 
-#: cd_fif4.py:1279
+#: cd_fif4.py:1311
 msgid "Preset is loaded:"
 msgstr "Voreinstellung ist geladen:"
 
-#: cd_fif4.py:1327
+#: cd_fif4.py:1359
 msgid "Choose file to find in it"
 msgstr "Datei zum Durchsuchen auswählen"
 
-#: cd_fif4.py:1332
+#: cd_fif4.py:1364
 msgid "Initial search folder"
 msgstr "Startsuchverzeichnis"
 
-#: cd_fif4.py:1433
+#: cd_fif4.py:1465
 msgid "\"Replace\" is only for single-line Find pattern"
 msgstr "\"Ersetzen\" gilt nur für einzeiliges \"Suchen\"-Muster"
 
-#: cd_fif4.py:1434
+#: cd_fif4.py:1466
 msgid "\"Replace\" is only for \"-?+?\" mode"
 msgstr "\"Ersetzen\" gilt nur für Modus \"-?+?\""
 
-#: cd_fif4.py:1436
+#: cd_fif4.py:1468
 msgid "\"Replace\" is for \"Syntax elements\" turned off"
 msgstr "\"Ersetzen\" gilt nur für ausgeschaltete Option \"Syntax-Elemente\""
 
-#: cd_fif4.py:1437
+#: cd_fif4.py:1469
 msgid "\"Replace\" is for \"Lexer path for all fragments\" turned off"
 msgstr "\"Ersetzen\" gilt nur für ausgeschaltete Option \"Lexerpfad für alle Fragmente\""
 
-#: cd_fif4.py:1473
+#: cd_fif4.py:1505
 msgid "Replace all in files/tabs?"
 msgstr "Alle ersetzen in Dateien/Dateireitern?"
 
-#: cd_fif4.py:1486
+#: cd_fif4.py:1518
 msgid "With"
 msgstr "Durch"
 
-#: cd_fif4.py:1494
+#: cd_fif4.py:1526
 msgid "Pattern to replace with.\rTo substitute found RegEx groups: \\1, \\2, ...\rTo substitute the entire match: \\g<0> or \\0"
 msgstr "Ersetzungsmuster.\n"
 "Um gefundene Regex-Gruppen zu ersetzen: \\1, \\2, ...\n"
 "Um den ganzen Suchtreffer zu ersetzen: \\g<0> or \\0"
 
-#: cd_fif4.py:1497
+#: cd_fif4.py:1529
 msgid "Click or F4 - Start replacements\rShift+Click or Shift+F4 - Start emulation:\r  show report of replacements\r  and do not make changes."
 msgstr "Klick oder F4 - Ersetzungen starten\n"
 "Shift+Klick oder Shift+F4 - Simulation starten:\n"
 "  Ersetzungsbericht anzeigen,\n"
 "  ohne Änderungen vorzunehmen."
 
-#: cd_fif4.py:1502
+#: cd_fif4.py:1534
 msgid "Click or Shift+F4 - Start emulation:\r  show report of replacements\r  and do not make changes."
 msgstr "Klick oder Shift+F4 - Simulation starten:\n"
 "  Ersetzungsbericht anzeigen,\n"
 "  ohne Änderungen vorzunehmen."
 
-#: cd_fif4.py:1505
+#: cd_fif4.py:1537
 msgid "R&eplace"
 msgstr "&Ersetzen"
 
-#: cd_fif4.py:1505
+#: cd_fif4.py:1537
 msgid "&Emulate"
 msgstr "&Simulieren"
 
-#: cd_fif4.py:1507
+#: cd_fif4.py:1539
 msgid "With:"
 msgstr "Durch:"
 
-#: cd_fif4.py:1512
+#: cd_fif4.py:1544
 msgid "Replace (EMULATION)"
 msgstr "Ersetzen (SIMULATION)"
 
-#: cd_fif4.py:1537 cd_fif4.py:1539 cd_fif4.py:1541
+#: cd_fif4.py:1569 cd_fif4.py:1571 cd_fif4.py:1573
+#, python-brace-format
 msgid "Fill the field \"{}\""
 msgstr "Feld \"{}\" ausfüllen"
 
-#: cd_fif4.py:1607
+#: cd_fif4.py:1639
 msgid "masks"
 msgstr "Masken"
 
-#: cd_fif4.py:1636
+#: cd_fif4.py:1668
 msgid "Reset a&ll"
 msgstr "A&lle zurücksetzen"
 
-#: cd_fif4.py:1638
+#: cd_fif4.py:1670
 msgid "En&codings plan:"
 msgstr "&Kodierungsplan:"
 
-#: cd_fif4.py:1639
+#: cd_fif4.py:1671
 msgid "Set masks"
 msgstr "Masken definieren"
 
-#: cd_fif4.py:1645
+#: cd_fif4.py:1677
+#, python-brace-format
 msgid "Step &1: {}"
 msgstr "Schritt &1: {}"
 
-#: cd_fif4.py:1646
+#: cd_fif4.py:1678
+#, python-brace-format
 msgid "Step &2: {}"
 msgstr "Schritt &2: {}"
 
-#: cd_fif4.py:1647
+#: cd_fif4.py:1679
+#, python-brace-format
 msgid "Step &3: {}"
 msgstr "Schritt &3: {}"
 
-#: cd_fif4.py:1649
+#: cd_fif4.py:1681
+#, python-brace-format
 msgid "Use &default steps: {}"
 msgstr "Stan&dardschritte verwenden: {}"
 
-#: cd_fif4.py:1659
+#: cd_fif4.py:1691
 msgid "Show relati&ve paths"
 msgstr "Relati&ve Pfade anzeigen"
 
-#: cd_fif4.py:1661
+#: cd_fif4.py:1693
 msgid "Show &modification time"
 msgstr "Änderungsdatu&m anzeigen"
 
-#: cd_fif4.py:1665
+#: cd_fif4.py:1697
 msgid "Results &tree: "
 msgstr "Ergebnis&baum: "
 
-#: cd_fif4.py:1670
+#: cd_fif4.py:1702
 msgid "Show le&xer path for all fragments (slowdown)"
 msgstr "Le&xerpfad für alle Fragmente anzeigen (zeitintensiv)"
 
-#: cd_fif4.py:1672
+#: cd_fif4.py:1704
 msgid "Add le&xer path to file path in the statusbar"
 msgstr "Le&xerpfad zum Dateipfad in der Statusleiste hinzufügen"
 
-#: cd_fif4.py:1677
+#: cd_fif4.py:1709
 msgid "Go to next found fragment"
 msgstr "Geh zum nächsten gefundenen Fragment"
 
-#: cd_fif4.py:1678
+#: cd_fif4.py:1710
 msgid "Go to prev found fragment"
 msgstr "Geh zum vorigen gefundenen Fragment"
 
 #  Go to the next tab/file, found as fragment in a tabname/filename pattern
-#: cd_fif4.py:1679
+#: cd_fif4.py:1711
 msgid "Go to next tab/file found fragment"
 msgstr "Geh zum nächsten gefundenen Dateireiter-/Datei-Fragment"
 
 #  Go to the prev tab/file, found as fragment in a tabname/filename pattern
-#: cd_fif4.py:1680
+#: cd_fif4.py:1712
 msgid "Go to prev tab/file found fragment"
 msgstr "Geh zum vorigen gefundenen Dateireiter-/Datei-Fragment"
 
-#: cd_fif4.py:1682
+#: cd_fif4.py:1714
 msgid "Open found fragment in tab"
 msgstr "Gefundenes Fragment im Dateireiter öffnen"
 
-#: cd_fif4.py:1684
+#: cd_fif4.py:1716
 msgid "Prepare to search in the So&urce"
 msgstr "Vorbereiten auf die Suche in der &Quelldatei"
 
-#: cd_fif4.py:1685
+#: cd_fif4.py:1717
 msgid "Prepare to search in the Sou&rce and the lexer path"
 msgstr "Vorbereiten auf die Suche in der Q&uelldatei und im Lexerpfad"
 
-#: cd_fif4.py:1699 cd_fif4.py:1776
+#: cd_fif4.py:1731 cd_fif4.py:1808
 msgid "Copy Results to new tab"
 msgstr "Ergebnis in einen neuen Dateireiter kopieren"
 
-#: cd_fif4.py:1706
+#: cd_fif4.py:1738
 msgid "Choose start &folder"
 msgstr "Start&verzeichnis auswählen"
 
-#: cd_fif4.py:1708
+#: cd_fif4.py:1740
 msgid "Choose fil&e to find in it"
 msgstr "Dat&ei zum Durchsuchen auswählen"
 
-#: cd_fif4.py:1710
+#: cd_fif4.py:1742
 msgid "C&ut last folder segment"
 msgstr "Letztes Verzeichnissegment ausschneiden"
 
-#: cd_fif4.py:1713
+#: cd_fif4.py:1745
 msgid "Use folder of the &current file"
 msgstr "Verzei&chnis der aktuellen Datei verwenden"
 
-#: cd_fif4.py:1716
+#: cd_fif4.py:1748
 msgid "Prepare a search in the current f&ile (on disk)"
 msgstr "Eine Suche in der aktuellen Date&i (auf Disk) vorbereiten"
 
-#: cd_fif4.py:1719
+#: cd_fif4.py:1751
 msgid "Prepare a search in the current ta&b (in memory)"
 msgstr "Eine Suche im aktuellen Dateireiter (im RAM) vor&bereiten"
 
-#: cd_fif4.py:1721
+#: cd_fif4.py:1753
 msgid "Prepare a search in &all tabs (in memory)"
 msgstr "Eine Suche in &allen Dateireitern (im RAM) vorbereiten"
 
-#: cd_fif4.py:1725
+#: cd_fif4.py:1757
 msgid " swaps with"
 msgstr " tauscht mit"
 
-#: cd_fif4.py:1730
+#: cd_fif4.py:1762
+#, python-brace-format
 msgid "Restore prev ({}/{}) executed parameters"
 msgstr "Die vorher ({}/{}) ausgeführten Parameter wiederherstellen"
 
-#: cd_fif4.py:1732
+#: cd_fif4.py:1764
+#, python-brace-format
 msgid "Restore next ({}/{}) executed parameters"
 msgstr "Die nächsten ({}/{}) ausgeführten Parameter wiederherstellen"
 
-#: cd_fif4.py:1735
+#: cd_fif4.py:1767
 msgid "&Create new preset"
 msgstr "&Neue Voreinstellung erstellen"
 
-#: cd_fif4.py:1737
+#: cd_fif4.py:1769
 msgid "&Remove preset"
 msgstr "Voreinstellung entfe&rnen"
 
-#: cd_fif4.py:1739
+#: cd_fif4.py:1771
 msgid "&View preset"
 msgstr "&Voreinstellung anzeigen"
 
-#: cd_fif4.py:1741
+#: cd_fif4.py:1773
 msgid "Change preset &position"
 msgstr "&Position der Voreinstellung wechseln"
 
-#: cd_fif4.py:1743
+#: cd_fif4.py:1775
 msgid "Choo&se preset"
 msgstr "Voreinstellung au&swählen"
 
-#: cd_fif4.py:1750
+#: cd_fif4.py:1782
 msgid "&Append macro var"
 msgstr "Makrovariable &anhängen"
 
-#: cd_fif4.py:1752
+#: cd_fif4.py:1784
 msgid "Define n&ew custom var"
 msgstr "N&eue eigene Variable definieren"
 
-#: cd_fif4.py:1753
+#: cd_fif4.py:1785
 msgid "Chan&ge/remove custom var"
 msgstr "Ei&gene Variable ändern/entfernen"
 
-#: cd_fif4.py:1757
+#: cd_fif4.py:1789
 msgid "E&xpand all vars"
 msgstr "Alle Variablen er&weitern"
 
-#: cd_fif4.py:1762
+#: cd_fif4.py:1794
 msgid "Help"
 msgstr "Hilfe"
 
-#: cd_fif4.py:1764
+#: cd_fif4.py:1796
 msgid "Sco&pe"
 msgstr "&Bereich"
 
-#: cd_fif4.py:1765
+#: cd_fif4.py:1797
 msgid "Pre&sets"
 msgstr "Vorein&stellungen"
 
-#: cd_fif4.py:1766
+#: cd_fif4.py:1798
 msgid "Macro v&ars"
 msgstr "Makrov&ariablen"
 
-#: cd_fif4.py:1767
+#: cd_fif4.py:1799
 msgid "Engine options.&.."
 msgstr "Engine-Optionen.&.."
 
-#: cd_fif4.py:1770
+#: cd_fif4.py:1802
 msgid "Replace with..."
 msgstr "Ersetzen durch..."
 
-#: cd_fif4.py:1772
+#: cd_fif4.py:1804
 msgid "Emulate Replace with..."
 msgstr "Ersetzen durch... simulieren"
 
-#: cd_fif4.py:1774
+#: cd_fif4.py:1806
 msgid "Fast search (ignore some options)"
 msgstr "Schnellsuche (ignoriert einige Optionen)"
 
-#: cd_fif4.py:1837
+#: cd_fif4.py:1869
 msgid "Menu"
 msgstr "Menü"
 
-#: cd_fif4.py:1977
+#: cd_fif4.py:2013
 msgid "Fragments?"
 msgstr "Fragmente?"
 
-#: cd_fif4.py:1978
+#: cd_fif4.py:2014
 msgid "[Filtered /] Found fragments"
 msgstr "(Gefilterte/)Gefundene Fragmente"
 
-#: cd_fif4.py:1981
+#: cd_fif4.py:2017
 msgid "Files?"
 msgstr "Dateien?"
 
-#: cd_fif4.py:1982
+#: cd_fif4.py:2018
 msgid "Reported / Parsed [/ Stacked] files"
 msgstr "Berichtete/Durchsuchte(/Gesammelte) Dateien"
 
-#: cd_fif4.py:1985
+#: cd_fif4.py:2021
 msgid "Dirs?"
 msgstr "Verzeichnisse?"
 
-#: cd_fif4.py:1986
+#: cd_fif4.py:2022
 msgid "Reported [/ Stacked] dirs"
 msgstr "Berichtete(/Gesammelte) Verzeichnisse"
 
-#: cd_fif4.py:1991
+#: cd_fif4.py:2027
 msgid "Timing?"
 msgstr "Timing?"
 
-#: cd_fif4.py:1992
+#: cd_fif4.py:2028
 msgid "Last act duration"
 msgstr "Dauer der letzten Aktion"
 
-#: cd_fif4.py:2166
+#: cd_fif4.py:2204
+#, python-brace-format
 msgid "Name \"{}\" is already used"
 msgstr "Name \"{}\" ist bereits vergeben"
 
-#: cd_fif4.py:2170
+#: cd_fif4.py:2208
 msgid "&Name:"
 msgstr "&Name:"
 
-#: cd_fif4.py:2172
+#: cd_fif4.py:2210
 msgid "Val&ue:"
 msgstr "&Wert:"
 
-#: cd_fif4.py:2174
+#: cd_fif4.py:2212
 msgid "Add &var"
 msgstr "&Variable hinzufügen"
 
-#: cd_fif4.py:2175
+#: cd_fif4.py:2213
 msgid "Add &path"
 msgstr "&Pfad hinzufügen"
 
-#: cd_fif4.py:2176
+#: cd_fif4.py:2214
 msgid "Remove"
 msgstr "Entfernen"
 
-#: cd_fif4.py:2183
+#: cd_fif4.py:2221
 msgid "Remove?"
 msgstr "Entfernen?"
 
-#: cd_fif4.py:2197
+#: cd_fif4.py:2235
 msgid "Append macro vars"
 msgstr "Makrovariablen anhängen"
 
-#: cd_fif4.py:2468
-msgid "Stop {self.observer.step_name[-1]}?"
-msgstr "{self.observer.step_name[-1]} stoppen?"
-
-#: cd_fif4.py:2468
+#: cd_fif4.py:2511
 msgid "Stop?"
 msgstr "Stoppen?"
 
-#: cd_fif4.py:2519 cd_fif4.py:2521 cd_fif4.py:2523
+#: cd_fif4.py:2562 cd_fif4.py:2564 cd_fif4.py:2566
+#, python-brace-format
 msgid "Fix quotes in the field \"{}\""
 msgstr "Anführungszeichen im Feld \"{}\" reparieren"
 
-#: cd_fif4.py:2526
+#: cd_fif4.py:2569
+#, python-brace-format
 msgid "Fix EOL in the field \"{}\""
 msgstr "Zeilenschaltungszeichen im Feld \"{}\" reparieren"
 
-#: cd_fif4.py:2530
+#: cd_fif4.py:2573
+#, python-brace-format
 msgid ""
 "Set correct \"{}\" reg.ex.\n"
 "\n"
@@ -693,63 +702,64 @@ msgstr ""
 "Fehler:\n"
 "{}"
 
-#: cd_fif4.py:2533
+#: cd_fif4.py:2576
 msgid "Set not included folders"
 msgstr "Nicht-inkludierte Verzeichnisse festlegen"
 
-#: cd_fif4.py:3182
+#: cd_fif4.py:3233
 msgid "Emulation terminated"
 msgstr "Simulation abgebrochen"
 
-#: cd_fif4.py:3182
+#: cd_fif4.py:3233
 msgid "Emulation completed"
 msgstr "Simulation abgeschlossen"
 
-#: cd_fif4.py:3184
+#: cd_fif4.py:3235
 msgid "Replacements terminated"
 msgstr "Ersetzungen abgebrochen"
 
-#: cd_fif4.py:3184
+#: cd_fif4.py:3235
 msgid "Replacements completed"
 msgstr "Ersetzungen abgeschlossen"
 
-#: cd_fif4.py:3186
+#: cd_fif4.py:3237
 msgid "Search terminated"
 msgstr "Suche abgebrochen"
 
-#: cd_fif4.py:3186
+#: cd_fif4.py:3237
 msgid "Search completed"
 msgstr "Suche abgeschlossen"
 
-#: cd_fif4.py:3893
+#: cd_fif4.py:3945
+#, python-brace-format
 msgid "Skip \"{}\" item: {}"
 msgstr "\"{}\"-Eintrag überspringen: {}"
 
-#: cd_fif4.py:4487
+#: cd_fif4.py:4539
 msgid "styles "
 msgstr "Stilen "
 
-#: cd_fif4.py:4489
+#: cd_fif4.py:4541
 msgid "+EMULATION: Replace"
 msgstr "+SIMULATION: Ersetzen"
 
-#: cd_fif4.py:4491
+#: cd_fif4.py:4543
 msgid "+Replace"
 msgstr "+Ersetzen"
 
-#: cd_fif4.py:4493
+#: cd_fif4.py:4545
 msgid "+Search"
 msgstr "+Suche"
 
-#: cd_fif4.py:4494
+#: cd_fif4.py:4546
 msgid " when"
 msgstr "wenn"
 
-#: cd_fif4.py:4495
+#: cd_fif4.py:4547
 msgid ". Report with"
 msgstr ". Bericht mit"
 
-#: cd_fif4.py:4717
+#: cd_fif4.py:4768
 msgid "NOTE: Skipping option \"skip hidden files/dirs\". Pass the warning to app author."
 msgstr "HINWEIS: Option \"skip hidden files/dirs\" wird übersprungen. Schicken Sie die Warnung an den Programmautor."
 
@@ -1076,98 +1086,112 @@ msgstr "Erstes gefundenes Fragment automatisch auswählen."
 msgid "If N>0, do not show all files, which sizes are bigger than this N (in Kb)."
 msgstr "Wenn N>0, dann keine Datei größer N (KB) anzeigen."
 
+#: cd_fif4_cs.py:241
+msgid "store_results"
+msgstr "store_results"
+
 #: cd_fif4_cs.py:242
+msgid ""
+"Store executed parameters with found results.\n"
+"Use Alt+LF/RT to switch executed parameters only.\n"
+"Use Shift+Ctrl+Alt+LF/RT to switch executed parameters and stored results."
+msgstr ""
+"Ausgeführte Parameter mit gefundenen Ergebnissen speichern.\n"
+"Alt+←/→ wechselt nur zwischen ausgeführten Parametern.\n"
+"Shift+Strg+Alt+←/→ wechselt zwischen ausgeführten Parametern und gespeicherten Ergebnissen."
+
+#: cd_fif4_cs.py:251
 msgid "Height of dialog grid cell (min 25)."
 msgstr "Höhe der Dialograster-Zelle (min. 25)"
 
-#: cd_fif4_cs.py:247 cd_fif4_cs.py:254 cd_fif4_cs.py:261 cd_fif4_cs.py:268
-#: cd_fif4_cs.py:275 cd_fif4_cs.py:286 cd_fif4_cs.py:292 cd_fif4_cs.py:298
-#: cd_fif4_cs.py:308
+#: cd_fif4_cs.py:256 cd_fif4_cs.py:263 cd_fif4_cs.py:270 cd_fif4_cs.py:277
+#: cd_fif4_cs.py:284 cd_fif4_cs.py:295 cd_fif4_cs.py:301 cd_fif4_cs.py:307
+#: cd_fif4_cs.py:317
 msgid "Dialog_layout"
 msgstr "Dialog-Layout"
 
-#: cd_fif4_cs.py:249
+#: cd_fif4_cs.py:258
 msgid "Width of button \"=\" (min 15)."
 msgstr "Breite des Schalters \"=\" (min. 15)."
 
-#: cd_fif4_cs.py:256
+#: cd_fif4_cs.py:265
 msgid "Width of button to switch regex/case/words (min 30)."
 msgstr "Breite des Schalters für den Wechsel zw. Regex/Schreibung/Wort (min. 30)"
 
-#: cd_fif4_cs.py:263
+#: cd_fif4_cs.py:272
 msgid "Minimal width of fields to set files/folders (min 150)."
 msgstr "Minimale Feldbreiten für die Definition von Dateien/Ordnern (min. 150)."
 
-#: cd_fif4_cs.py:270
+#: cd_fif4_cs.py:279
 msgid "Statusbar height."
 msgstr "Höhe der Statusleiste."
 
-#: cd_fif4_cs.py:277
+#: cd_fif4_cs.py:286
 msgid "Styles of statusbar fields."
 msgstr "Stile der Statusleistenfelder."
 
-#: cd_fif4_cs.py:288
+#: cd_fif4_cs.py:297
 msgid "Sub-dialog \"Replace\" x-shift"
 msgstr "x-Versatz des \"Ersetzen\"-Paneels."
 
-#: cd_fif4_cs.py:294
+#: cd_fif4_cs.py:303
 msgid "Sub-dialog \"Replace\" y-shift"
 msgstr "y-Versatz des \"Ersetzen\"-Paneels."
 
-#: cd_fif4_cs.py:301
+#: cd_fif4_cs.py:310
 msgid "Dialog title style"
 msgstr "Stil der Dialogüberschrift"
 
-#: cd_fif4_cs.py:311
+#: cd_fif4_cs.py:320
 msgid "Full file path of log file (requires app restart)."
 msgstr "Vollständiger Dateipfad der Protokolldatei (erfordert App-Neustart)."
 
-#: cd_fif4_cs.py:315
+#: cd_fif4_cs.py:324
 msgid "Logging"
 msgstr "Protokoll"
 
-#: cd_fif4_cs.py:320
+#: cd_fif4_cs.py:329
 msgid "Extra search options"
 msgstr "Extra-Suchoptionen"
 
-#: cd_fif4_cs.py:321
+#: cd_fif4_cs.py:330
 msgid "Options to view Results"
 msgstr "Optionen für die Ergebnisanzeige"
 
-#: cd_fif4_cs.py:323
+#: cd_fif4_cs.py:332
 #, python-brace-format
 msgid "F3/{u}F3 - next/prev fragment, ^F3/^{u}F3 - next/prev file fragment, Enter|DblClick - open."
 msgstr "F3/{u}F3 - nächstes/voriges Fragment, ^F3/^{u}F3 - nächstes/voriges Dateifragment, Enter|Doppelklick - Öffnen."
 
-#: cd_fif4_cs.py:325
+#: cd_fif4_cs.py:334
 msgid "Results. "
 msgstr "Ergebnis. "
 
-#: cd_fif4_cs.py:326
+#: cd_fif4_cs.py:335
 msgid "Source. "
 msgstr "Quelle. "
 
-#: cd_fif4_cs.py:329
+#: cd_fif4_cs.py:338
 msgid "Alt+Down - pattern history"
 msgstr "Alt+Ab - Musterverlauf"
 
-#: cd_fif4_cs.py:331
+#: cd_fif4_cs.py:340
 msgid "Regular expression"
 msgstr "Regulärer Ausdruck"
 
-#: cd_fif4_cs.py:332
+#: cd_fif4_cs.py:341
 msgid "Case sensitive"
 msgstr "Groß-/Kleinschreibung"
 
-#: cd_fif4_cs.py:333
+#: cd_fif4_cs.py:342
 msgid "Whole words"
 msgstr "Ganzes Wort"
 
-#: cd_fif4_cs.py:334
+#: cd_fif4_cs.py:343
 msgid "Use multi-line input field"
 msgstr "Mehrzeiliges Eingabefeld verwenden"
 
-#: cd_fif4_cs.py:335
+#: cd_fif4_cs.py:344
 msgid ""
 "Sort picked files by modification time.\n"
 "↓↓ from newest.\n"
@@ -1177,11 +1201,11 @@ msgstr ""
 "↓↓ absteigend.\n"
 "↑↑ aufsteigend."
 
-#: cd_fif4_cs.py:338
+#: cd_fif4_cs.py:347
 msgid "Fin&d"
 msgstr "&Suchen"
 
-#: cd_fif4_cs.py:339
+#: cd_fif4_cs.py:348
 msgid ""
 "Start search (F2)\n"
 "Shift+Click Start fast search (Shift+F2)"
@@ -1189,7 +1213,7 @@ msgstr ""
 "Suche starten (F2)\n"
 "Shift+Klick Schnellsuche starten (Shift+F2)"
 
-#: cd_fif4_cs.py:341
+#: cd_fif4_cs.py:350
 msgid ""
 "Space-separated file or folder masks.\n"
 "Folder mask starts with \"/\".\n"
@@ -1203,11 +1227,12 @@ msgstr ""
 "\"?\" für jedes Zeichen, \"*\" für jedes Fragment.\n"
 "Hinweis: \"*\" findet alle Namen, \"*.*\" findet nicht alle."
 
-#: cd_fif4_cs.py:346
+#: cd_fif4_cs.py:355
 msgid "Exclude file[s]/folder[s]\n"
 msgstr "Datei(en)/Verzeichnis(se) ausschließen\n"
 
-#: cd_fif4_cs.py:346
+#: cd_fif4_cs.py:355
+#, python-brace-format
 msgid ""
 "\n"
 "\n"
@@ -1221,7 +1246,8 @@ msgstr ""
 "   {}\n"
 "Vgl. zum Wechseln die Engine-Option \"always_not_in_files\"."
 
-#: cd_fif4_cs.py:353
+#: cd_fif4_cs.py:362
+#, python-brace-format
 msgid ""
 "Start folder(s).\n"
 "Space-separated folders.\n"
@@ -1237,7 +1263,7 @@ msgstr ""
 "{} oder {{t}} für die Suche in Dateireitern.\n"
 "Strg+Shift+Auf - Letztes Verzeichnissegment abschneiden."
 
-#: cd_fif4_cs.py:361
+#: cd_fif4_cs.py:370
 msgid ""
 "Depth - how many folder levels to search.\n"
 "Use Ctrl+↑/↓ to change this option."
@@ -1245,7 +1271,7 @@ msgstr ""
 "Tiefe - Anzahl der Verzeichnisebenen für die Suche.\n"
 "Strg+↑/↓ wechselt diese Option."
 
-#: cd_fif4_cs.py:364
+#: cd_fif4_cs.py:373
 msgid ""
 "Click or Ctrl+B\n"
 "   Choose folder.\n"
@@ -1257,11 +1283,11 @@ msgstr ""
 "Shift+Klick oder Strg+Shift+B\n"
 "   Datei zum Durchsuchen auswählen."
 
-#: cd_fif4_cs.py:369
+#: cd_fif4_cs.py:378
 msgid "All a&ges"
 msgstr "&Jedes Alter"
 
-#: cd_fif4_cs.py:370
+#: cd_fif4_cs.py:379
 msgid ""
 "Show result line with its adjacent lines (above/below).\n"
 "\"-N+M\" - N lines above and M lines below.\n"
@@ -1271,7 +1297,7 @@ msgstr ""
 "\"-N+M\" - N Zeilen darüber und M Zeilen darunter.\n"
 "Option einschalten, um den Einstellungsdialog einzublenden."
 
-#: cd_fif4_cs.py:373
+#: cd_fif4_cs.py:382
 #, python-brace-format
 msgid ""
 "{OTH4FND}. \n"
@@ -1280,25 +1306,25 @@ msgstr ""
 "{OTH4FND}. \n"
 "Wechseln via Popup-Menü."
 
-#: cd_fif4_cs.py:375
+#: cd_fif4_cs.py:384
 msgid "&Find:"
 msgstr "Suchen &nach:"
 
-#: cd_fif4_cs.py:376
+#: cd_fif4_cs.py:385
 msgid "F&iles:"
 msgstr "&Dateien:"
 
 #  Was "'Ex&:'. The translation keeps 'Exkl.&:' because 'Überspringen&:' is too long
 #  for the label and 'exclude', 'ignore', 'skip' have the same meaning in this context.
-#: cd_fif4_cs.py:377
+#: cd_fif4_cs.py:386
 msgid "Skip&:"
 msgstr "Exkl.&:"
 
-#: cd_fif4_cs.py:379
+#: cd_fif4_cs.py:388
 msgid "F&rom:"
 msgstr "&Von:"
 
-#: cd_fif4_cs.py:380
+#: cd_fif4_cs.py:389
 msgid ""
 "Pattern to find. \n"
 "It can be multi-line. Newline is shown as \"§\".\n"
@@ -1310,51 +1336,51 @@ msgstr ""
 "Shift+Enter hängt \"§\" ans Ende des Suchmusters an.\n"
 "Im Mehrzeilenmodus (\"+\") kann man normale Zeilenschaltungen sehen/einfügen."
 
-#: cd_fif4_cs.py:387
+#: cd_fif4_cs.py:396
 msgid "To search in tabs"
 msgstr "In Dateireitern zu suchen"
 
-#: cd_fif4_cs.py:390
+#: cd_fif4_cs.py:399
 msgid "Folder(s) of the loaded project"
 msgstr "Verzeichnis(se) des geladenen Projekts"
 
-#: cd_fif4_cs.py:393
+#: cd_fif4_cs.py:402
 msgid "Full path"
 msgstr "Vollständiger Pfad"
 
-#: cd_fif4_cs.py:396
+#: cd_fif4_cs.py:405
 msgid "File folder path"
 msgstr "Dateipfad"
 
-#: cd_fif4_cs.py:399
+#: cd_fif4_cs.py:408
 msgid "File name only, without folder path"
 msgstr "Dateiname ohne Pfad"
 
-#: cd_fif4_cs.py:402
+#: cd_fif4_cs.py:411
 msgid "File name without extension and path"
 msgstr "Dateiname ohne Typ und Pfad"
 
-#: cd_fif4_cs.py:405
+#: cd_fif4_cs.py:414
 msgid "File extension"
 msgstr "Dateityp"
 
-#: cd_fif4_cs.py:408
+#: cd_fif4_cs.py:417
 msgid "Text of current line"
 msgstr "Text der aktuellen Zeile"
 
-#: cd_fif4_cs.py:411
+#: cd_fif4_cs.py:420
 msgid "Selected text"
 msgstr "Ausgewählter Text"
 
-#: cd_fif4_cs.py:414
+#: cd_fif4_cs.py:423
 msgid "Text of current word"
 msgstr "Text des aktuellen Wortes"
 
-#: cd_fif4_cs.py:422
+#: cd_fif4_cs.py:431
 msgid "DLG_HELP_KEYS"
 msgstr "DLG_HELP_KEYS"
 
-#: cd_fif4_cs.py:422
+#: cd_fif4_cs.py:431
 msgid ""
 "\n"
 "┌───────────────────────────────────────┬────────────────────┬────────────────────────────────────┐\n"
@@ -1400,7 +1426,7 @@ msgid ""
 "│ Choose preset to apply                │              Alt+S │                                    │\n"
 "│ Restore prev/next executed parameters │            Alt+←/→ │                                    │\n"
 "├───────────────────────────────────────┼────────────────────┼────────────────────────────────────┤\n"
-"│ Append macro-var to current field     │             Ctrl+A │ If focus in editable field         │\n"
+"│ Append macro-var to current field     │             Ctrl+M │ If focus in editable field         │\n"
 "│ Show fields after vars substitution   │       Ctrl+Shift+A │                                    │\n"
 "├───────────────────────────────────────┼────────────────────┼────────────────────────────────────┤\n"
 "│ Expand/Shrink Results height          │       Ctrl+Alt+↓/↑ │                                    │\n"
@@ -1463,7 +1489,7 @@ msgstr ""
 "│ Vorher/Nachher ausgeführte Parameter      │              Alt+←/→ │                                      │\n"
 "│   wiederherstellen                        │                      │                                      │\n"
 "├───────────────────────────────────────────┼──────────────────────┼──────────────────────────────────────┤\n"
-"│ Makrovar an aktuelles Feld anhängen       │               Strg+A │ Wenn Fokus auf dem Eingabefeld liegt.│\n"
+"│ Makrovar an aktuelles Feld anhängen       │               Strg+M │ Wenn Fokus auf dem Eingabefeld liegt.│\n"
 "│ Felder nach Variablenersetzung anzeigen   │         Strg+Shift+A │                                      │\n"
 "├───────────────────────────────────────────┼──────────────────────┼──────────────────────────────────────┤\n"
 "│ Ergebnishöhe vergrößern/verkleinern       │         Strg+Alt+↓/↑ │                                      │\n"
@@ -1479,11 +1505,11 @@ msgstr ""
 "│ CudaTexts \"Ersetzen\"-Dialog aufrufen      │               Strg+R │   kopiert.                           │\n"
 "└───────────────────────────────────────────┴──────────────────────┴──────────────────────────────────────┘\n"
 
-#: cd_fif4_cs.py:483
+#: cd_fif4_cs.py:492
 msgid "DLG_HELP_FIND"
 msgstr "DLG_HELP_FIND"
 
-#: cd_fif4_cs.py:484
+#: cd_fif4_cs.py:493
 #, python-brace-format
 msgid ""
 "Plugin provides 3 CudaText commands to display its dialog:\n"
@@ -1755,17 +1781,17 @@ msgstr ""
 "———————————————————————————————————————————————————————————————————————————————————————————— \n"
 "Lang andauernde Suchvorgänge können mit der [Esc]-Taste unterbrochen werden.\n"
 
-#: cd_fif4_cs.py:626
+#: cd_fif4_cs.py:635
 msgid "DLG_HELP_RPLS"
 msgstr "DLG_HELP_RPLS"
 
-#: cd_fif4_cs.py:627
+#: cd_fif4_cs.py:636
 msgid ""
 "Plugin provides ...\n"
 "\n"
 "———————————————————————————————————————————————————————————————————————————————————————————— \n"
 "String to replace (pattern) can include macro variable.\n"
-"Use Ctrl+A to view all variables, select and append one.\n"
+"Use Ctrl+M to view all variables, select and append one.\n"
 "In single-line control the newlines are shown as §.\n"
 "\n"
 "\n"
@@ -1776,18 +1802,18 @@ msgstr ""
 "\n"
 "———————————————————————————————————————————————————————————————————————————————————————————— \n"
 "Der Ersetzungs-String (Muster) darf Makrovariablen enthalten.\n"
-"Strg+A zeigt alle Variablen an, wovon eine ausgewählt und angehängt werden kann.\n"
+"Strg+M zeigt alle Variablen an, wovon eine ausgewählt und angehängt werden kann.\n"
 "Im einzeiligen Suchfeld werden Zeilenschaltungen als '§' angezeigt.\n"
 "\n"
 "\n"
 "———————————————————————————————————————————————————————————————————————————————————————————— \n"
 "Lang andauernde Suchvorgänge können mit der [Esc]-Taste unterbrochen werden.\n"
 
-#: cd_fif4_cs.py:641
+#: cd_fif4_cs.py:650
 msgid "DLG_HELP_RESULTS"
 msgstr "DLG_HELP_RESULTS"
 
-#: cd_fif4_cs.py:642
+#: cd_fif4_cs.py:651
 msgid ""
 "Only the options \n"
 "    \"-N+M\" (with lines above/below)\n"
@@ -1927,11 +1953,11 @@ msgstr ""
 "\"folder lines\" und \"file lines\" für die korrekte Darstellung aufbereitet (per Ordnerzusammenführung).\n"
 "Im Extremfall wird das Format automatisch auf \"<path:r>:line\" eingestellt.\n"
 
-#: cd_fif4_cs.py:712
+#: cd_fif4_cs.py:721
 msgid "DLG_HELP_SPEED"
 msgstr "DLG_HELP_SPEED"
 
-#: cd_fif4_cs.py:713
+#: cd_fif4_cs.py:722
 #, python-brace-format
 msgid ""
 "Some of the search parameters slightly decrease the search speed.\n"
@@ -2051,11 +2077,11 @@ msgstr ""
 "    - \"skip_file_size_more(KB)\",\n"
 "    - \"dont_show_file_size_more(KB)\".\n"
 
-#: cd_fif4_cs.py:777
+#: cd_fif4_cs.py:786
 msgid "DLG_HELP_TRICKS"
 msgstr "DLG_HELP_TRICKS"
 
-#: cd_fif4_cs.py:778
+#: cd_fif4_cs.py:787
 #, python-brace-format
 msgid ""
 "Shift+F2 starts the single search, which ignores slowing down options such as:\n"
@@ -2177,11 +2203,11 @@ msgstr ""
 "Wie vermeidet man separate Schaltflächen (CudaText und FindInFiles) im App-Wechseldialog des Betriebssystems?\n"
 "Indem man die CudaText-Option ui_taskbar_mode auf 'false' setzt.\n"
 
-#: cd_fif4_cs.py:844
+#: cd_fif4_cs.py:853
 msgid "Welcome to the plugin's GitHub page"
 msgstr "Willkommen auf der GitHub-Seite des Plug-ins"
 
-#: cd_fif4_cs.py:846
+#: cd_fif4_cs.py:855
 msgid "folders and files picking"
 msgstr "Verzeichnisse und Dateien einsammeln"
 
@@ -2189,19 +2215,19 @@ msgstr "Verzeichnisse und Dateien einsammeln"
 msgid "Fail. Use only for python file."
 msgstr "Gescheitert. Nur für eine Python-Datei verwenden."
 
-#: cd_kv_dlg.py:1881
+#: cd_kv_dlg.py:1884
 msgid "Apply the tunings to controls of all dialogs."
 msgstr "Die Justierungen auf Kontrollobjekte aller Dialoge anwenden."
 
-#: cd_kv_dlg.py:1929
+#: cd_kv_dlg.py:1932
 msgid "&Save"
 msgstr "&Speichern"
 
-#: cd_kv_dlg.py:1930
+#: cd_kv_dlg.py:1933
 msgid "Cancel"
 msgstr "Abbrechen"
 
-#: cd_kv_dlg.py:1933
+#: cd_kv_dlg.py:1936
 msgid "Tuning text vertical alignment for control pairs"
 msgstr "Senkrechte Textausrichtung für Kontrollobjekt-Paare justieren"
 
@@ -2271,7 +2297,7 @@ msgstr "Nur Win: Windows-UTF-8 (CP_UTF8)"
 
 #: encodings.py:42
 msgid "West Europe"
-msgstr "Westeuropäisch"
+msgstr "Westeuropa"
 
 #: encodings.py:44
 msgid "Esperanto, Maltese"
